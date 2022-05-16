@@ -4,5 +4,6 @@
 |-----|----|------|-----|-----|-------|
 1|Shreyas|Computer science|<img src="/A-division-2021-22/Group8repo/blob/main/WhatsApp%20Image%202022-05-15%20at%2010.47.54%20PM.jpeg?raw=true" width=140 height=130>|Cricket|Opposite ESI hospital,Gadag|
 2|Srinivas.Upparatti|Electronics and communication|<img src="https://github.com/A-division-2021-22/Group8repo/blob/main/IMG_20210705_110442.jpg" width=140 height130>|Video editing|Basav colony Vaibhav Nagar Bauxite Road Belagavi|
-3|Siddarthgouda Patil|Computer Science|<img src="/A-division-2021-22/Group8repo/blob/main/WhatsApp%20Image%202022-05-15%20at%2010.42.20%20PM.jpeg?raw=true" width=140 heigth=140>|playing Games|Shreenagar,Vantmuri Colony,Belagavi|
-4||Bio medical||Reading News||
+3|Siddarthgouda Patil|Computer Science|<img src="/A-division-2021-22/Group8repo/blob/main/WhatsApp%20Image%202022-05-15%20at%2010.42.20%20PM.jpeg?raw=true" width=140 heigth=140>|playing Games|Shreenagar,Vantmuri Colony,Belgavi|
+4|K S Ruthika Priya|Bio medical||Reading News|kaddirampur( post) hospet(T) vijayanagar(Dist)|         ![WhatsApp Image 2022-05-16 at 8 49 51 AM](https://user-images.githubusercontent.com/105505220/168515620-05257dc2-f418-47fb-832f-c3cbae8df17b.jpeg)
+
