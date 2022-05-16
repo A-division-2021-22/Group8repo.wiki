@@ -1,5 +1,5 @@
 # INFORMATION
 |Sl.no|Name|Branch|Photo|Hobby|
-|-----|----|------|-----|-----|
+|-----|----|------|-----|-----|-----|
 1|Shreyas|Computer science|<img src="/A-division-2021-22/Group8repo/blob/main/WhatsApp%20Image%202022-05-15%20at%2010.47.54%20PM.jpeg?raw=true" width=140 height=140>|Cricket|
-2|Srinivas.Upparatti|Electronics and communication|<img src="https://github.com/A-division-2021-22/Group8repo/blob/main/IMG_20210705_110442.jpg" width=100>|Video editing|
+2|Srinivas.Upparatti|Electronics and communication|<img src="https://github.com/A-division-2021-22/Group8repo/blob/main/IMG_20210705_110442.jpg" width=100>|Video editing|Basav colony,Vaibhav nagar Bauxite Road Belgaum|
