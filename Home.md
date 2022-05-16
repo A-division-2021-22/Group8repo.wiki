@@ -1,7 +1,7 @@
 # INFORMATION
 ## Mentor-Prof.Anirudha Potdar
-|Sl.no|Name|Branch|Photo|Hobbies/Intrest|Address|
-|-----|----|------|-----|---------------|-------|
+|Sl.no|Name|Branch|Photo|Hobbies/Interests|Address|
+|-----|----|------|-----|-----------------|-------|
 1|Shreyas Pilli|Computer science|<img src="/A-division-2021-22/Group8repo/blob/main/WhatsApp%20Image%202022-05-15%20at%2010.47.54%20PM.jpeg?raw=true" width=140 height=130>|Cricket|Opposite ESI hospital,Gadag|
 2|Srinivas.Upparatti|Electronics and communication|<img src="https://github.com/A-division-2021-22/Group8repo/blob/main/IMG_20210705_110442.jpg" width=140 height130>|Video editing,|Basav colony Vaibhav Nagar Bauxite Road Belagavi|
 3|Siddarthgouda Patil|Computer Science|<img src="/A-division-2021-22/Group8repo/blob/main/WhatsApp%20Image%202022-05-15%20at%2010.42.20%20PM.jpeg?raw=true" width=140 height=140>|playing Games|Shreenagar,Vantmuri Colony,Belgavi|
