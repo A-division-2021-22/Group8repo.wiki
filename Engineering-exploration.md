@@ -10,3 +10,14 @@
 |5|Do you want connectivity from your phone?|It would be good but should be within budget|Function|
 |6|Do you want voice assistant to the bot?|No|Function|
 |7|Do you want dedicated buttons for play,pause and to control volume?|yes|Function|
+|8|what should be the size of it?|44.1*7.1*24.5|constraint|
+|9|what should be its cost?|5000|constraint|
+|10|what should be the maximum weight?|9kgs|constraint|
+
+
+
+
+
+
+
+\
