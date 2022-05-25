@@ -8,7 +8,7 @@
 |3|Do you want LED display or LCD display?|LED would be better|Function|
 |4|Do you want connectivity from your phone?|It would be good but should be within budget|Function|
 |5|Do you want dedicated buttons for play,pause and to control volume?|yes|Function|
-|6|what should be the size of it?|44.1/7.1/24.5|constraint|
+|6|what should be the size of it?|44.17/124.5|constraint|
 |7|what should be its cost?|5000|constraint|
 |8|what should be the maximum weight?|9kgs|constraint|
 |9|DO you want xylophone portable so that you carry|yes|objective|
