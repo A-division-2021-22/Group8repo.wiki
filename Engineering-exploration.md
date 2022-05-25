@@ -1,4 +1,6 @@
 # Team no-8
+## Problem definition
+### Small kids want to listen music and as they are very small they cant play instruments on their own,we are creating a musical bot which can play instrument for them whenever they want.
 |Sl.no|Questions|Answers|Objectives/Functions/Constraints|
 |-----|---------|-------|------------------------------|
 |1|Should the machine run on electricity or battery?|It will be better if it has both option|Function|
