@@ -13,7 +13,7 @@
 |8|what should be the maximum weight?|9kgs|constraint|
 |9|DO you want xylophone portable so that you carry|yes|objective|
 |10|Do you want machine to user friendly|yes|objective|
-|11|Do you want voice assistant in the box|No|objevtive|
+|11|Do you want voice assistant in the box|No|objective|
 
 
 
