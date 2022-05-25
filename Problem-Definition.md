@@ -5,7 +5,7 @@
 |-----|---------|-------|------------------------------|
 |1|Should the machine be manually operated or automatic?|Automatic|Function|
 |2|Do you want LED to show on and off?|yes|Objective|
-|3|Do you want LED display or LCD display?|LED would be better|Function|
+|3|Do you want LED display or LCD display or TFT dispaly?|LED would be better|Function|
 |4|Do you want connectivity from your phone?|It would be good but should be within budget|Function|
 |5|Do you want dedicated buttons for play,pause and to control volume?|yes|Function|
 |6|what should be the size of it?|44.17/124.5|constraint|
