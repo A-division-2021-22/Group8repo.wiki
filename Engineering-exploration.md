@@ -13,6 +13,9 @@
 |8|what should be the size of it?|44.1*7.1*24.5|constraint|
 |9|what should be its cost?|5000|constraint|
 |10|what should be the maximum weight?|9kgs|constraint|
+|8|DO you want xylophone portable so that you carry|yes|objective|
+|9|Do you want machine to user friendly|yes|objective|
+|10|Do you want voice assistant in the box|No|objevtive|
 
 
 
