@@ -1,0 +1,10 @@
+# Team no-8
+|Sl.no|Questions|Answers|Objectives/Functions/Constraints|
+|-----|---------|-------|------------------------------|
+|1|Should the machine run on electricity or battery?|It will be better if it has both option|Function|
+|2|Should the machine be manually operated or automatic?|Automatic|Function|
+|3|Do you want LED indicator or screen?|Screen would be better|Function|
+|4|Do you want LED display or LCD display?|LED would be better|Function|
+|5|Do you want connectivity from your phone?|It would be good but should be within budget|Function|
+|6|Do you want voice assistant to the bot?|No|Function|
+|7|Do you want dedicated buttons for play,pause and to control volume?|yes|Function|
