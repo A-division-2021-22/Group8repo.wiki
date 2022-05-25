@@ -13,9 +13,8 @@
 |8|what should be the maximum weight?|9kgs|constraint|
 |9|DO you want xylophone portable so that you carry|yes|objective|
 |10|Do you want machine to user friendly|yes|objective|
-|11|Do you want voice assistant in the box|No|objective|
-|12|Do you opinion of sleep timer and background recording|Yes only sleep timer no need of voice recording|Function|
-|13|Do you want height adjustable|No need|Objective|
+|11|Do you opinion of sleep timer and background recording|Yes only sleep timer no need of voice recording|Function|
+
 
 
 
