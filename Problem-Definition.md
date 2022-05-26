@@ -14,6 +14,8 @@
 |9|DO you want xylophone portable so that you carry|yes|objective|
 |10|Do you want machine to user friendly|yes|objective|
 |11|Do you opinion of sleep timer and background recording|Yes only sleep timer no need of voice recording|Function|
+|12|what should be the pitch?|A=442Hz|constraint|
+|13|what should be the dimensions?|48 1/2"x24 1/2"|constraint|
 
 
 
