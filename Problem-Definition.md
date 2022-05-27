@@ -16,7 +16,7 @@
 |11|Do you opinion of sleep timer and background recording|Yes only sleep timer no need of voice recording|Function|
 |12|what should be the pitch?|A=442Hz|constraint|
 |13|what should be the dimensions?|48 1/2"x24 1/2"|constraint|
-|14|Materials to be used for machine body(wood or plastic or any other materials)|objective|
+|14|Materials to be used for machine body(wood or plastic or any other materials)|wood|objective|
 
 ## Identifying Clients Objectives
 |Sl.no|Objectives|
