@@ -24,6 +24,7 @@
 |1|Want led light indicator for ONN and OFF|
 |2|Machine to be portable|
 |3|Machine to be user friendly|
+|4|Wood material to be used|
 
 
 ## Identifying Clients constraints
@@ -40,7 +41,8 @@
 |-----|---------|
 |1|The machine should be Automatic|
 |2|TFT display should be placed in the Machine|
-|3|Want dedicated play pause and volume controll button|
+|3|Want dedicated play pause and volume control button|
+|4|Want function of sleep timer|
 
 
 
