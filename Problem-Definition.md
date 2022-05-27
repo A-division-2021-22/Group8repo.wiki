@@ -17,6 +17,31 @@
 |12|what should be the pitch?|A=442Hz|constraint|
 |13|what should be the dimensions?|48 1/2"x24 1/2"|constraint|
 
+## Identifying Clients Objectives
+|Sl.no|Objectives|
+|-----|----------|
+|1|Want led light indicator for ONN and OFF|
+|2|Machine to be portable|
+|3|Machine to be user friendly|
+
+
+## Identifying Clients constraints
+|Sl.no|Constraints|
+|-----|-----------|
+|1|The machine should be 2.5cm thick and 38.5 cm long|
+|2|The machine should be not more than 9kg|
+|3|The machine should have the the pitch of 442hz|
+|4|Cost of Machine should be within Rs-5000|
+
+
+## Identifying Clients Functions
+|Sl.no|Functions|
+|-----|---------|
+|1|The machine should be Automatic|
+|2|TFT display should be placed in the Machine|
+|3|Want dedicated play pause and volume controll button|
+
+
 
 
 
