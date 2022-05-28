@@ -18,7 +18,7 @@
 |13|what should be the dimensions?|48 1/2"x24 1/2"|constraint|
 |14|Materials to be used for machine body(wood or plastic or any other materials)|wood|objective|
 
-##1.3Identifying Clients Objectives
+## 1.3 Identifying Clients Objectives
 |Sl.no|Objectives|
 |-----|----------|
 |1|Want led light indicator for ONN and OFF|
@@ -27,7 +27,7 @@
 |4|Wood material to be used|
 
 
-## 1.4Identifying Clients constraints
+## 1.4 Identifying Clients constraints
 |Sl.no|Constraints|
 |-----|-----------|
 |1|The machine should be 2.5cm thick and 38.5 cm long|
@@ -36,7 +36,7 @@
 |4|Cost of Machine should be within Rs-5000|
 
 
-## 1.5Identifying Clients Functions
+## 1.5 Identifying Clients Functions
 |Sl.no|Functions|
 |-----|---------|
 |1|The machine should be Automatic|
