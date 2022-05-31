@@ -8,3 +8,8 @@
 |5|Should have options to play pause and change the songs|Dedicated buttons will be alloted|
 |6|Should have option to increase and decrease volume|Dedicated volume control will be intalled|
 |7|Should timer to stop at given time|This function will be displayed on screen|
+
+## 2.5 Establishing means- Morphological Chart
+|SI NO.|Functions|Mean 1|Mean 2|Mean 3|Mean 4| 
+
+
