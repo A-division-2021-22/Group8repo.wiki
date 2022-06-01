@@ -15,8 +15,15 @@
 |9|Check mobile connectivity|
 |10|check the working of the bot and indicators|
 
+## 2.2 Function tree
+
+## 2.3 Functional Clustering
+
+## 2.4 Sub Systems Identified
+
 
 ## 2.5 Establishing means- Morphological Chart
 |SI NO.|Functions|Mean 1|Mean 2|Mean 3|Mean 4| 
+|------|---------|------|------|------|------|
 
 
