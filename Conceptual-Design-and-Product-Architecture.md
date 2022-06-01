@@ -1,8 +1,9 @@
 
 ## 2.1 Establishing Functions
+                    table1:list of all identified function
+
 |sl.no|Functions|
 |-----|---------|
-                           table1:list of all identified function
 |1|select a musical instrument|
 |2|Required safety measures to be taken while making a bot|
 |3|Add the required functions needed by the user |
