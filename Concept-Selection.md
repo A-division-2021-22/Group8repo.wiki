@@ -8,4 +8,5 @@
 |4.|Safety|4|
 |5.|Ease of use|8|
 |6.|Maintenance|8|
-|7.|space|5|
+|7.|Space|5|
+|8.|Portability|8|
