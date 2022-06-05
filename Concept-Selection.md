@@ -2,10 +2,10 @@
 
 |S.No | Design Objectives |Weight|
 |-----|-------------------|------|
-|1.|Aesthetics||
-|2.|Cost||
-|3.|Installation||
-|4.|Safety||
-|5.|Ease of use||
-|6.|Maintenance||
-|7.|space||
+|1.|Aesthetics|8|
+|2.|Cost|7|
+|3.|Installation|3|
+|4.|Safety|4|
+|5.|Ease of use|8|
+|6.|Maintenance|8|
+|7.|space|5|
