@@ -15,17 +15,17 @@
 ## B.Pugh Chart
 |S.No|Desig Objective|weight|Concept 1|Concept 2|Concept 3|Concept 4|
 |----|---------------|------|---------|---------|---------|---------|
-|1.|Asthetics|8|||Datum||
-|2.|Cost|7|||Datum|||
-|3.|Installation|3|||Datum||
-|4.|Safety|4|||Datum||
-|5.|Ease of use|8||||Datum||
-|6.|Maintenance|8||||Datum||
-|7.|Space|5||||Datum||
-|8.|Portability|8||||Datum||
-|9.|+ Score|||||||
-|10.|- Score||||||
-|11.|Total||||||
+|1.|Asthetics|8|+||Datum||
+|2.|Cost|7|-||Datum|||
+|3.|Installation|3|++||Datum||
+|4.|Safety|4|++||Datum||
+|5.|Ease of use|8|+||Datum||
+|6.|Maintenance|8|+||Datum||
+|7.|Space|5|-||Datum||
+|8.|Portability|8|+||Datum||
+|9.|+ Score||+46||0||
+|10.|- Score||-12||0|
+|11.|Total||34||0||
 
 
 
