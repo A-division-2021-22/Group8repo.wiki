@@ -23,5 +23,9 @@
 |6.|Maintenance|8||||||
 |7.|Space|5||||||
 |8.|Portability|8||||||
+|9.|+ Score|||||||
+|10.|- Score||||||
+|11.|Total||||||
+
 
 
