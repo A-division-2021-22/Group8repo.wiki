@@ -27,5 +27,8 @@
 |10.|- Score||-12|-28|0|-28|
 |11.|Total||34|-9|0|3|
 
+## C.Concept selection
+
+
 
 
