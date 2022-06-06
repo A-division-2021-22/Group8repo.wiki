@@ -28,6 +28,8 @@
 |11.|Total||34|-9|0|3|
 
 ## C.Concept selection
+<img src="https://github.com/A-division-2021-22/Group8repo/blob/main/concept.jpg" width=500 height=500>
+
 
 
 
