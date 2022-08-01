@@ -39,6 +39,30 @@ Total Mass = Mass of Upper spherical ball+ Mass of Stick without Upper spherical
            = 8.77g
         
            = 0.00877Kg~0.009Kg
+### 4:
+
+## Total Load on 1st Motor:
+L = Total Mass + Weight of Servo motor(MG 996R):
+
+
+  = 0.009kg + 0.055kg 
+
+  = 0.064kg
+
+## Total Load on 2nd Motor:
+L = Total Mass
+  
+  = 0.009kg
+
+### 5:
+
+
+## Force 
+F1 = 0.064*0.6
+
+   = 0.038kg 
+
+F2 = 0.009*
 
 
 
