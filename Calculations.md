@@ -1,0 +1,45 @@
+### 1:
+## Volume of Stick without Upper spherical ball:
+* radius=0.3cm
+* length=14.7cm
+* formula v=pi*r*r*h=4.156cm^3
+
+## Volume of Upper spherical ball:
+* radius=1cm
+* formula v=4/3*pi*r^3=4.188cm^3
+
+### 2:
+## Density of Upper spherical ball material(Wood)=1.8g/cm^3
+## Density of stick material(Wood)=0.3g/cm^3
+
+### 3:
+## Mass of Upper spherical ball
+## Formula
+Mass = density of the material*volume of Upper spherical ball
+
+     = 4.188cm^3*1.8g/cm^3
+     
+     =7.53g
+
+## Mass of Stick without Upper spherical ball
+## Formula
+
+Mass = density of the material*volume of Stick without Upper spherical ball
+
+     = 4.156cm^3*0.3g/cm^3 
+
+     = 1.24g
+
+## Total mass of stick is:
+
+Total Mass = Mass of Upper spherical ball+ Mass of Stick without Upper spherical ball:
+
+           = 7.53g+1.24g
+
+           = 8.77g
+        
+           = 0.00877Kg~0.009Kg
+
+
+
+
