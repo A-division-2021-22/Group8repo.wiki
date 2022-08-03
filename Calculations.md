@@ -73,9 +73,20 @@ F2 = 0.009kg
  ## Torque
 T1 = 0.038*11
   
-   = 0.5kgcm
+   = 0.418kgcm
+
+
+FOS=0.418*1.5
+
+
+=0.627kgcm
 
 T2 = 0.036kgcm
+
+FOS=0.036*1.5 
+
+
+=0.54kgcm
 
 
 # Power Calculations
@@ -91,16 +102,10 @@ LED*3->20mA*3
 ->200+60=260mA
 
 
-Factor of safety
+->1A @ 5v
 
 
-=260mA*1.5
 
-
-=390mA @ 5v
-
-
-=1A @ 5v
 
 ### 12v
 
@@ -111,16 +116,8 @@ servo motor*2->1400mA*2
 =2800mA
 
 
-factor of safety
+->2A @ 5v
 
-
-=2800*1.5
-
-
-=4200mA @ 12v
-
-
-=4A @ 12v 
  
 
 
