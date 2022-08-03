@@ -66,7 +66,63 @@ F1 = 0.064*0.6
 
    = 0.038kg 
 
-F2 = 0.009*
+F2 = 0.009kg
+
+### 6:
+
+ ## Torque
+T1 = 0.038*11
+  
+   = 0.5kgcm
+
+T2 = 0.036kgcm
+
+
+# Power Calculations
+
+### 5v
+
+Arduino*1-> 200mA*1
+
+
+LED*3->20mA*3
+
+
+->200+60=260mA
+
+
+Factor of safety
+
+
+=260mA*1.5
+
+
+=390mA @ 5v
+
+
+=1A @ 5v
+
+### 12v
+
+
+servo motor*2->1400mA*2
+
+
+=2800mA
+
+
+factor of safety
+
+
+=2800*1.5
+
+
+=4200mA @ 12v
+
+
+=4A @ 12v 
+ 
+
 
 
 
