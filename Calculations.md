@@ -1,3 +1,7 @@
+3D MODEL
+
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group8repo/a1c074f427fec0ce21649fa19a1ae131b5834c8c/xylo%20pic.jpeg" height=400 width=400>
+
 ### 1:
 ## Volume of Stick without Upper spherical ball:
 * radius=0.3cm
